@@ -1,0 +1,3 @@
+f= open("fantasy-bird-illustration_23-2151496092.avif")
+print(f)
+
